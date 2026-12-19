@@ -1,0 +1,9 @@
+{
+  "projects": {
+    "default": "luvitus-store",
+    "church flow": "churchflow-d3bf9",
+    "firebase use": "luvitus-global-limited"
+  },
+  "targets": {},
+  "etags": {}
+}
